@@ -20,21 +20,22 @@ Values marked "about" are read from the charts.
 
 ### Emirates
 
-![Emirates: sentiment trends and cabin classes](emirates-trends.png)
+<img width="1456" height="827" alt="image" src="https://github.com/user-attachments/assets/10e20264-24e6-4916-8bd8-de8df6fc335f" />
+
 
 - **Sentiment fell and has not recovered.** It was close to neutral in 2016, dropped to about -0.5 by 2018 and has stayed near that level since.
 - **Economy is the weak point.** About 74% of Economy reviews are negative, compared with about 52% in Business and 35% in First.
 
 ### Qatar Airways
 
-![Qatar Airways: sentiment trends and cabin classes](qatar-trends.png)
+<img width="1456" height="827" alt="image" src="https://github.com/user-attachments/assets/7814f71b-523d-4240-be2a-065e0fa78361" />
 
 - **It has the best scores of the three, but they are slipping.** Average sentiment peaked at about 0.6 in 2021, then fell to about 0.1 in 2022 and close to 0 in early 2024.
 - **Economy and Business passengers express joy equally often** (28% and 27% of reviews). The gap is in the negative emotions: anger, disgust, fear and sadness make up 29% of Economy reviews and 20% of Business reviews.
 
 ### Singapore Airlines
 
-![Singapore Airlines: sentiment trends and cabin classes](singapore-trends.png)
+<img width="1456" height="827" alt="image" src="https://github.com/user-attachments/assets/caa572d3-7682-4715-9423-50960a329101" />
 
 - **Premium Economy scores lowest.** It is the only cabin with negative average sentiment, and about 57% of its reviews are negative. Two of the 15 review topics are also about Premium Economy.
 - **Sentiment hit its lowest point in 2021 (about -0.7) and has recovered since**, although 2021 and 2024 have very few reviews.
